@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru" data-theme="phosphor">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Эссе о том, что может ждать человечество после появления суперинтеллекта.">
+  <meta name="theme-color" content="#22251e">
+  <title>После сигнала</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;1,400&family=Unbounded:wght@500;600;750;850&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="essay.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#chapter-1" data-copy="skip">К тексту эссе</a>
+  <header class="topbar">
+    <div class="bar-inner">
+      <a class="brand" href="#top" aria-label="After Signal">
+        <svg viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M0 9h6v4H0zm8-9h5v6H8zm0 16h5v6H8zm8-7h6v4h-6zM8 8h6v6H8z"/></svg>
+        AFTER<span>_</span>SIGNAL<span>.NET</span>
+      </a>
+      <div class="controls">
+        <div class="themes" role="group" data-label="palette" aria-label="Цвет обложки">
+          <button type="button" class="swatch phosphor" data-theme-choice="phosphor" data-label="phosphor" aria-label="Фосфорный" aria-pressed="true"></button>
+          <button type="button" class="swatch amber" data-theme-choice="amber" data-label="amber" aria-label="Янтарный" aria-pressed="false"></button>
+          <button type="button" class="swatch lavender" data-theme-choice="lavender" data-label="lavender" aria-label="Лавандовый" aria-pressed="false"></button>
+          <button type="button" class="swatch blue" data-theme-choice="blue" data-label="blue" aria-label="Голубой" aria-pressed="false"></button>
+        </div>
+        <button type="button" id="language" class="language" aria-label="Switch to English" lang="en">EN</button>
+      </div>
+    </div>
+    <div id="progress" class="progress" aria-hidden="true"></div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="essay-title">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <h1 id="essay-title"><span data-copy="titleFirst">ПОСЛЕ</span><span class="striped" data-copy="titleSecond">СИГНАЛА</span></h1>
+          <p class="tagline" data-copy="tagline">Если мы переживём появление суперинтеллекта, каким станет человеческое будущее?</p>
+        </div>
+        <figure class="terminal">
+          <figcaption><span class="terminal-name"><i aria-hidden="true"></i> FUTURE.EXE</span><span class="terminal-close" aria-hidden="true">×</span></figcaption>
+          <div class="screen">
+            <pre id="ascii" aria-hidden="true"></pre>
+          </div>
+          <div class="terminal-foot">
+            <span id="scene-count">01/07</span>
+            <div class="scene-controls" role="group" data-label="sceneControls" aria-label="Переключение сцен">
+              <button type="button" data-scene-step="-1" data-label="previousScene" aria-label="Предыдущая сцена">←</button>
+              <button type="button" data-scene-step="1" data-label="nextScene" aria-label="Следующая сцена">→</button>
+            </div>
+          </div>
+        </figure>
+        <a class="enter" href="#contents"><span aria-hidden="true">↓</span><span data-copy="enter">К ОГЛАВЛЕНИЮ</span></a>
+      </div>
+    </section>
+    <nav class="wrap chapter-index" id="contents" aria-labelledby="index-title" tabindex="-1">
+      <div class="index-inner">
+        <h2 id="index-title" data-copy="contents">Оглавление</h2>
+        <ol id="toc"></ol>
+      </div>
+    </nav>
+    <article class="wrap reading" id="essay" aria-labelledby="essay-title"></article>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner"><span>AFTER_SIGNAL.NET</span><a href="#top" data-copy="top">К началу</a></div>
+  </footer>
+</body>
+</html>
